@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Un parc à moins de 300 m ? Pas pour un habitant sur deux.</title>
+  <meta name="description" content="Dans la Métropole de Lyon, l&#x27;accès à un parc dépend d&#x27;abord de la commune où l&#x27;on habite.">
+  <meta name="generator" content="PubMap 0.6.0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Un parc à moins de 300 m ? Pas pour un habitant sur deux.">
+  <meta property="og:description" content="Dans la Métropole de Lyon, l&#x27;accès à un parc dépend d&#x27;abord de la commune où l&#x27;on habite.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="lib/maplibre-gl.css">
+  <link rel="stylesheet" href="pubmap.css">
+</head>
+<body>
+  <div id="pm-app">
+    <aside id="pm-panneau" aria-label="Récit de la carte">
+      <button id="pm-poignee" type="button" aria-label="Ouvrir ou fermer le panneau"><span></span></button>
+      <div id="pm-contenu">
+        <header id="pm-entete">
+          <p id="pm-surtitre"></p>
+          <h1 id="pm-titre"></h1>
+        </header>
+        <div id="pm-intro" class="pm-texte"></div>
+        <div id="pm-chiffres"></div>
+        <nav id="pm-onglets" aria-label="Chapitres"></nav>
+        <div id="pm-recit"></div>
+        <section id="pm-legende" aria-label="Légende"></section>
+        <section id="pm-calques" aria-label="Couches"></section>
+        <section id="pm-filtres" aria-label="Filtres"></section>
+        <details id="pm-credits"><summary>Sources et méthode</summary><div class="pm-texte"></div></details>
+        <footer id="pm-pied"></footer>
+      </div>
+    </aside>
+    <main id="pm-carte" aria-label="Carte"></main>
+  </div>
+  <noscript>Cette carte nécessite JavaScript.</noscript>
+  <script type="module" src="pubmap.js"></script>
+</body>
+</html>

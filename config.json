@@ -1,0 +1,1833 @@
+{
+ "generator": "PubMap 0.6.0",
+ "projectUrl": "https://github.com/sphaxyycode/pubmap",
+ "lang": "fr",
+ "meta": {
+  "kicker": "Prisme urbain, bureau d'études · pour le Collectif Parcs pour tous · décembre 2026",
+  "title": "Un parc à moins de 300 m ? Pas pour un habitant sur deux.",
+  "intro": "Dans la Métropole de Lyon, l'accès à un parc dépend d'abord de la commune où l'on habite.",
+  "credits": "**Espaces verts** : Métropole de Lyon, « Parcs, places et jardins avec indice de canopée », extraction du 6 décembre 2026 (Licence Ouverte). **Population et revenus** : INSEE, Filosofi 2021, carreaux de 200 m. **Rues et chemins** : © les contributeurs d'OpenStreetMap (ODbL).\n\n**Méthode** : espaces d'au moins 0,5 ha, distance de 300 m en ligne droite (repère de l'OMS Europe, 2017). La population d'un carreau est supposée répartie également. « Modeste » désigne le tiers des habitants en appartement au niveau de vie moyen de carreau le plus bas (moins de 22 200 € par an).\n\n**Limites** : le résultat dépend du seuil de surface (28 % sans parc si l'on compte tous les parcs, 70 % à partir de 1 ha) ; entrées réelles des parcs inconnues, forêts et jardins privés non comptés, places minérales comptées si elles dépassent 0,5 ha.\n\n*Travail universitaire. Prisme urbain et le Collectif Parcs pour tous sont fictifs ; les données sont réelles.*"
+ },
+ "figures": [
+  {
+   "value": "53 %",
+   "label": "des habitants n'ont pas d'espace vert public d'au moins 0,5 ha à 300 m"
+  },
+  {
+   "value": "36 % → 62 %",
+   "label": "à Lyon, puis dans les 57 autres communes"
+  },
+  {
+   "value": "162 000",
+   "label": "habitants modestes, en appartement, presque entièrement hors de portée"
+  }
+ ],
+ "theme": {
+  "dark": false,
+  "accent": "#54278f",
+  "panelBg": "#fbfaf7",
+  "text": "#1d2321",
+  "muted": "#5b6461",
+  "mapBg": "#f3f2ee",
+  "radius": 10,
+  "shadow": "douce",
+  "glass": false,
+  "fontTitle": "space-grotesk",
+  "fontBody": "inter",
+  "preset": "clair",
+  "titleSize": 25,
+  "bodySize": 14
+ },
+ "layout": {
+  "panel": "gauche",
+  "width": 400,
+  "mobile": "tiroir",
+  "folders": true,
+  "toggles": "separe"
+ },
+ "fonts": {
+  "fontTitle": {
+   "family": "Space Grotesk",
+   "stack": "system-ui, sans-serif"
+  },
+  "fontBody": {
+   "family": "Inter",
+   "stack": "system-ui, sans-serif"
+  }
+ },
+ "story": {
+  "mode": "onglets",
+  "chapters": [
+   {
+    "id": "le-constat",
+    "title": "Le constat",
+    "text": "Chaque carreau fait 200 m de côté. **Plus il est violet, plus il est loin d'un parc.**\n\nEnviron **700 000 habitants** sont hors de portée. À Lyon, cela concerne 36 % des habitants ; dans le reste de la Métropole, 62 %.\n\nCherchez votre adresse en haut de la carte, puis cliquez sur votre carreau.",
+    "bounds": [
+     4.684733338123211,
+     45.55221131066294,
+     5.067001413926109,
+     45.94044282519783
+    ],
+    "layers": [
+     "reperes",
+     "limites-communales",
+     "espaces-verts-publics-d-au-moins-0-5-ha",
+     "part-du-carreau-a-plus-de-300-m-d-un-par"
+    ]
+   },
+   {
+    "id": "les-plus-modestes",
+    "title": "Les plus modestes",
+    "text": "On ne garde que les secteurs où l'on vit surtout **en appartement** : sans jardin, on dépend davantage des parcs publics.\n\nParmi ces habitants, **52 %** du tiers le plus modeste sont sans parc proche, contre 45 % du tiers le plus aisé. L'écart vient surtout du lieu : **80 % des plus modestes vivent hors de Lyon**, contre 34 % des plus aisés.\n\nEn bleu foncé, les secteurs prioritaires : 162 000 habitants, d'abord à Vénissieux, Villeurbanne et Saint-Priest.",
+    "bounds": [
+     4.755,
+     45.655,
+     5.015,
+     45.835
+    ],
+    "layers": [
+     "reperes",
+     "limites-communales",
+     "espaces-verts-publics-d-au-moins-0-5-ha",
+     "niveau-de-vie-et-acces-aux-parcs"
+    ]
+   },
+   {
+    "id": "par-commune",
+    "title": "Par commune",
+    "text": "La **taille** du cercle donne le nombre d'habitants sans parc à 300 m, la **couleur** leur part dans la commune.\n\nLyon compte le plus de personnes concernées (164 000), mais l'une des plus faibles parts. Parmi les communes de plus de 25 000 habitants, la part culmine à Décines-Charpieu (74 %), Rillieux-la-Pape (72 %) et Meyzieu (66 %).\n\nVaulx-en-Velin fait exception (28 %), grâce à ses nombreux parcs de quartier.",
+    "bounds": [
+     4.684733338123211,
+     45.55221131066294,
+     5.067001413926109,
+     45.94044282519783
+    ],
+    "layers": [
+     "limites-communales",
+     "espaces-verts-publics-d-au-moins-0-5-ha",
+     "reperes",
+     "habitants-sans-parc-a-300-m"
+    ]
+   },
+   {
+    "id": "et-a-pied",
+    "title": "Et à pied ?",
+    "text": "300 m à vol d'oiseau ne font pas 300 m à pied. En suivant les rues et les chemins, ce ne sont plus 53 % mais **66 % des habitants** qui n'ont pas de parc à 300 m.\n\nVoies ferrées, grands axes et longs îlots imposent des détours : créer un passage ou une entrée peut rapprocher un parc sans en construire un nouveau.",
+    "bounds": [
+     4.8,
+     45.665,
+     5.03,
+     45.8
+    ],
+    "layers": [
+     "reperes",
+     "limites-communales",
+     "espaces-verts-publics-d-au-moins-0-5-ha",
+     "part-des-rues-a-plus-de-300-m-a-pied-d-u"
+    ]
+   }
+  ]
+ },
+ "basemap": {
+  "id": "ofm-positron",
+  "name": "Positron (OSM)",
+  "type": "vector",
+  "url": "https://tiles.openfreemap.org/styles/positron",
+  "attribution": "<a href=\"https://openfreemap.org\">OpenFreeMap</a> © <a href=\"https://www.openmaptiles.org/\">OpenMapTiles</a> © <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a>",
+  "hideLabels": true,
+  "opacity": 1.0,
+  "grey": false
+ },
+ "basemaps": [
+  {
+   "id": "ofm-positron",
+   "name": "Positron (OSM)",
+   "type": "vector",
+   "url": "https://tiles.openfreemap.org/styles/positron",
+   "attribution": "<a href=\"https://openfreemap.org\">OpenFreeMap</a> © <a href=\"https://www.openmaptiles.org/\">OpenMapTiles</a> © <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a>",
+   "hideLabels": true,
+   "opacity": 1.0,
+   "grey": false
+  },
+  {
+   "id": "ign-ortho",
+   "name": "Photographies aériennes",
+   "type": "raster",
+   "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/jpeg",
+   "attribution": "© <a href=\"https://www.ign.fr/\">IGN</a> – Géoplateforme",
+   "hideLabels": true,
+   "opacity": 1.0,
+   "grey": false
+  }
+ ],
+ "territory": {
+  "file": "data/_territoire.geojson",
+  "outline": "#1d2321",
+  "width": 2.2,
+  "mask": 0.65
+ },
+ "view": {
+  "source": "territoire",
+  "bounds": [
+   4.684733338123211,
+   45.55221131066294,
+   5.067001413926109,
+   45.94044282519783
+  ],
+  "minZoom": 9,
+  "maxZoom": 17,
+  "restrict": true
+ },
+ "layers": [
+  {
+   "overlay": null,
+   "opacity": 1.0,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "reperes",
+   "name": "Repères",
+   "file": "data/reperes.geojson",
+   "kind": "point",
+   "parts": [],
+   "filter": null,
+   "legend": {
+    "type": "classes",
+    "items": []
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": null,
+    "fields": []
+   },
+   "label": "nom",
+   "visible": true,
+   "toggle": false,
+   "inLegend": false,
+   "count": 9
+  },
+  {
+   "overlay": null,
+   "opacity": 1.0,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "habitants-sans-parc-a-300-m",
+   "name": "Habitants sans parc à 300 m",
+   "file": "data/habitants-sans-parc-a-300-m.geojson",
+   "kind": "point",
+   "parts": [
+    {
+     "type": "circle",
+     "size": 15.12,
+     "paint": {
+      "circle-color": [
+       "case",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         0.0
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         25.0
+        ]
+       ],
+       "#e9e6f3",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         25.0
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         50.0
+        ]
+       ],
+       "#c3bfe0",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         50.0
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         75.0
+        ]
+       ],
+       "#8f89c2",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         75.0
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         100.1
+        ]
+       ],
+       "#54278f",
+       "#54278f"
+      ],
+      "circle-radius": [
+       "*",
+       [
+        "coalesce",
+        [
+         "to-number",
+         [
+          "get",
+          "_db57fc9"
+         ]
+        ],
+        15.12
+       ],
+       0.5
+      ],
+      "circle-stroke-color": "#ffffff",
+      "circle-stroke-width": 1.32
+     }
+    }
+   ],
+   "filter": [
+    "any",
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      0.0
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      25.0
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      25.0
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      50.0
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      50.0
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      75.0
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      75.0
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      100.1
+     ]
+    ]
+   ],
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "moins de 25 %",
+      "kind": "circle",
+      "fill": "#e9e6f3",
+      "radius": 5,
+      "stroke": "#ffffff",
+      "width": 1.32
+     },
+     {
+      "label": "25 à 49 %",
+      "kind": "circle",
+      "fill": "#c3bfe0",
+      "radius": 5,
+      "stroke": "#ffffff",
+      "width": 1.32
+     },
+     {
+      "label": "50 à 74 %",
+      "kind": "circle",
+      "fill": "#8f89c2",
+      "radius": 5,
+      "stroke": "#ffffff",
+      "width": 1.32
+     },
+     {
+      "label": "75 % et plus",
+      "kind": "circle",
+      "fill": "#54278f",
+      "radius": 5,
+      "stroke": "#ffffff",
+      "width": 1.32
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": "nom",
+    "fields": [
+     {
+      "name": "ind_sum",
+      "label": "Habitants"
+     },
+     {
+      "name": "pop_sans_sum",
+      "label": "Sans parc à 300 m"
+     },
+     {
+      "name": "pct_sans",
+      "label": "Part (%)"
+     }
+    ]
+   },
+   "label": null,
+   "visible": false,
+   "toggle": false,
+   "inLegend": true,
+   "count": 58
+  },
+  {
+   "overlay": null,
+   "opacity": 1.0,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "limites-communales",
+   "name": "Limites communales",
+   "file": "data/limites-communales.geojson",
+   "kind": "line",
+   "parts": [
+    {
+     "type": "line",
+     "paint": {
+      "line-color": "#6d6a63",
+      "line-width": 1,
+      "line-opacity": 0.76
+     },
+     "layout": {
+      "line-cap": "square",
+      "line-join": "bevel"
+     }
+    }
+   ],
+   "filter": null,
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "Limites communales",
+      "kind": "line",
+      "stroke": "#6d6a63",
+      "width": 0.76
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": null,
+    "fields": []
+   },
+   "label": null,
+   "visible": true,
+   "toggle": true,
+   "inLegend": false,
+   "count": 58
+  },
+  {
+   "overlay": null,
+   "opacity": 1.0,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": true,
+   "id": "espaces-verts-publics-d-au-moins-0-5-ha",
+   "name": "Espaces verts publics d'au moins 0,5 ha",
+   "file": "data/espaces-verts-publics-d-au-moins-0-5-ha.geojson",
+   "kind": "polygon",
+   "parts": [
+    {
+     "type": "fill",
+     "paint": {
+      "fill-color": "#3f9a5f"
+     }
+    },
+    {
+     "type": "line",
+     "paint": {
+      "line-color": "#1f5e3a",
+      "line-width": 1,
+      "line-opacity": 0.76
+     },
+     "layout": {
+      "line-join": "bevel"
+     }
+    }
+   ],
+   "filter": null,
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "Espaces verts publics d'au moins 0,5 ha",
+      "kind": "fill",
+      "fill": "#3f9a5f",
+      "stroke": "#1f5e3a",
+      "width": 0.76
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": "nom",
+    "fields": [
+     {
+      "name": "indiccanop",
+      "label": "Indice de canopée (0 à 1)"
+     }
+    ]
+   },
+   "label": null,
+   "visible": true,
+   "toggle": true,
+   "inLegend": true,
+   "count": 341
+  },
+  {
+   "overlay": null,
+   "opacity": 1.0,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "zone-a-moins-de-300-m-a-vol-d-oiseau",
+   "name": "Zone à moins de 300 m à vol d'oiseau",
+   "file": "data/zone-a-moins-de-300-m-a-vol-d-oiseau.geojson",
+   "kind": "polygon",
+   "parts": [
+    {
+     "type": "fill",
+     "paint": {
+      "fill-color": "rgba(47,125,79,0.078)",
+      "fill-antialias": false
+     }
+    },
+    {
+     "type": "line",
+     "paint": {
+      "line-color": "#2f7d4f",
+      "line-width": 1.32,
+      "line-dasharray": [
+       4,
+       2
+      ]
+     },
+     "layout": {
+      "line-join": "bevel"
+     }
+    }
+   ],
+   "filter": null,
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "Zone à moins de 300 m à vol d'oiseau",
+      "kind": "fill",
+      "fill": "rgba(47,125,79,0.078)",
+      "stroke": "#2f7d4f",
+      "width": 1.32,
+      "dash": true
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": null,
+    "fields": []
+   },
+   "label": null,
+   "visible": false,
+   "toggle": true,
+   "inLegend": true,
+   "count": 1
+  },
+  {
+   "overlay": null,
+   "opacity": 0.82,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "part-des-rues-a-plus-de-300-m-a-pied-d-u",
+   "name": "Part des rues à plus de 300 m à pied d'un parc",
+   "file": "data/part-des-rues-a-plus-de-300-m-a-pied-d-u.geojson",
+   "kind": "polygon",
+   "parts": [
+    {
+     "type": "fill",
+     "paint": {
+      "fill-color": [
+       "case",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_pied"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         -0.01
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         0.05
+        ]
+       ],
+       "#e9e6f3",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_pied"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         0.05
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         49.95
+        ]
+       ],
+       "#c3bfe0",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_pied"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         49.95
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         99.95
+        ]
+       ],
+       "#8f89c2",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_pied"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         99.95
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_pied"
+          ]
+         ],
+         100.01
+        ]
+       ],
+       "#54278f",
+       "#54278f"
+      ]
+     }
+    }
+   ],
+   "filter": [
+    "any",
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_pied"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      -0.01
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      0.05
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_pied"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      0.05
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      49.95
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_pied"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      49.95
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      99.95
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_pied"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      99.95
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_pied"
+       ]
+      ],
+      100.01
+     ]
+    ]
+   ],
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "0 %",
+      "kind": "fill",
+      "fill": "#e9e6f3"
+     },
+     {
+      "label": "1 à 49 %",
+      "kind": "fill",
+      "fill": "#c3bfe0"
+     },
+     {
+      "label": "50 à 99 %",
+      "kind": "fill",
+      "fill": "#8f89c2"
+     },
+     {
+      "label": "100 %",
+      "kind": "fill",
+      "fill": "#54278f"
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": "commune",
+    "fields": [
+     {
+      "name": "ind",
+      "label": "Habitants du carreau"
+     },
+     {
+      "name": "pop_pied",
+      "label": "Sans parc à 300 m à pied"
+     },
+     {
+      "name": "pct_pied",
+      "label": "Rues à plus de 300 m à pied (%)"
+     },
+     {
+      "name": "pct_sans",
+      "label": "Pour comparer, à vol d'oiseau (%)"
+     }
+    ]
+   },
+   "label": null,
+   "visible": false,
+   "toggle": false,
+   "inLegend": true,
+   "count": 8082
+  },
+  {
+   "overlay": null,
+   "opacity": 0.88,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "niveau-de-vie-et-acces-aux-parcs",
+   "name": "Niveau de vie et accès aux parcs",
+   "file": "data/niveau-de-vie-et-acces-aux-parcs.geojson",
+   "kind": "polygon",
+   "parts": [
+    {
+     "type": "fill",
+     "paint": {
+      "fill-color": [
+       "case",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "1A"
+       ],
+       "#5ac8c8",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "2A"
+       ],
+       "#ace4e4",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "3A"
+       ],
+       "#e0e0e0",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "1B"
+       ],
+       "#5698b9",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "2B"
+       ],
+       "#a5add3",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "3B"
+       ],
+       "#dfb0d6",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "1C"
+       ],
+       "#3b4994",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "2C"
+       ],
+       "#8c62aa",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "3C"
+       ],
+       "#be64ac",
+       [
+        "==",
+        [
+         "to-string",
+         [
+          "get",
+          "classe"
+         ]
+        ],
+        "H"
+       ],
+       "#f6f5f1",
+       "#f6f5f1"
+      ]
+     }
+    }
+   ],
+   "filter": [
+    "any",
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "1A"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "2A"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "3A"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "1B"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "2B"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "3B"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "1C"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "2C"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "3C"
+    ],
+    [
+     "==",
+     [
+      "to-string",
+      [
+       "get",
+       "classe"
+      ]
+     ],
+     "H"
+    ]
+   ],
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "Modeste, bon accès",
+      "kind": "fill",
+      "fill": "#5ac8c8"
+     },
+     {
+      "label": "Moyen, bon accès",
+      "kind": "fill",
+      "fill": "#ace4e4"
+     },
+     {
+      "label": "Aisé, bon accès",
+      "kind": "fill",
+      "fill": "#e0e0e0"
+     },
+     {
+      "label": "Modeste, accès partiel",
+      "kind": "fill",
+      "fill": "#5698b9"
+     },
+     {
+      "label": "Moyen, accès partiel",
+      "kind": "fill",
+      "fill": "#a5add3"
+     },
+     {
+      "label": "Aisé, accès partiel",
+      "kind": "fill",
+      "fill": "#dfb0d6"
+     },
+     {
+      "label": "Modeste, sans accès",
+      "kind": "fill",
+      "fill": "#3b4994"
+     },
+     {
+      "label": "Moyen, sans accès",
+      "kind": "fill",
+      "fill": "#8c62aa"
+     },
+     {
+      "label": "Aisé, sans accès",
+      "kind": "fill",
+      "fill": "#be64ac"
+     },
+     {
+      "label": "Surtout des maisons (jardins privés)",
+      "kind": "fill",
+      "fill": "#f6f5f1"
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": "commune",
+    "fields": [
+     {
+      "name": "ind",
+      "label": "Habitants du carreau"
+     },
+     {
+      "name": "niv_vie",
+      "label": "Niveau de vie moyen (€/an)"
+     },
+     {
+      "name": "tx_pauv",
+      "label": "Ménages pauvres (%)"
+     },
+     {
+      "name": "habitat",
+      "label": "Logements"
+     },
+     {
+      "name": "pct_sans",
+      "label": "Surface à plus de 300 m (%)"
+     },
+     {
+      "name": "estime",
+      "label": "Valeurs estimées par l'INSEE"
+     }
+    ]
+   },
+   "label": null,
+   "visible": false,
+   "toggle": false,
+   "inLegend": true,
+   "count": 8082
+  },
+  {
+   "overlay": null,
+   "opacity": 0.82,
+   "minzoom": null,
+   "maxzoom": null,
+   "download": false,
+   "id": "part-du-carreau-a-plus-de-300-m-d-un-par",
+   "name": "Part du carreau à plus de 300 m d'un parc",
+   "file": "data/part-du-carreau-a-plus-de-300-m-d-un-par.geojson",
+   "kind": "polygon",
+   "parts": [
+    {
+     "type": "fill",
+     "paint": {
+      "fill-color": [
+       "case",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         -0.01
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         0.05
+        ]
+       ],
+       "#e9e6f3",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         0.05
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         49.95
+        ]
+       ],
+       "#c3bfe0",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         49.95
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         99.95
+        ]
+       ],
+       "#8f89c2",
+       [
+        "all",
+        [
+         "!=",
+         [
+          "get",
+          "pct_sans"
+         ],
+         null
+        ],
+        [
+         ">=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         99.95
+        ],
+        [
+         "<=",
+         [
+          "to-number",
+          [
+           "get",
+           "pct_sans"
+          ]
+         ],
+         100.01
+        ]
+       ],
+       "#54278f",
+       "#54278f"
+      ]
+     }
+    }
+   ],
+   "filter": [
+    "any",
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      -0.01
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      0.05
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      0.05
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      49.95
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      49.95
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      99.95
+     ]
+    ],
+    [
+     "all",
+     [
+      "!=",
+      [
+       "get",
+       "pct_sans"
+      ],
+      null
+     ],
+     [
+      ">=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      99.95
+     ],
+     [
+      "<=",
+      [
+       "to-number",
+       [
+        "get",
+        "pct_sans"
+       ]
+      ],
+      100.01
+     ]
+    ]
+   ],
+   "legend": {
+    "type": "classes",
+    "items": [
+     {
+      "label": "0 %",
+      "kind": "fill",
+      "fill": "#e9e6f3"
+     },
+     {
+      "label": "1 à 49 %",
+      "kind": "fill",
+      "fill": "#c3bfe0"
+     },
+     {
+      "label": "50 à 99 %",
+      "kind": "fill",
+      "fill": "#8f89c2"
+     },
+     {
+      "label": "100 %",
+      "kind": "fill",
+      "fill": "#54278f"
+     }
+    ]
+   },
+   "diagram": null,
+   "cluster": null,
+   "filters": [],
+   "popup": {
+    "title": "commune",
+    "fields": [
+     {
+      "name": "ind",
+      "label": "Habitants du carreau"
+     },
+     {
+      "name": "pop_sans",
+      "label": "Sans parc à 300 m"
+     },
+     {
+      "name": "pct_sans",
+      "label": "Surface à plus de 300 m (%)"
+     },
+     {
+      "name": "estime",
+      "label": "Valeurs estimées par l'INSEE"
+     }
+    ]
+   },
+   "label": null,
+   "visible": true,
+   "toggle": false,
+   "inLegend": true,
+   "count": 8082
+  }
+ ],
+ "images": {},
+ "tree": [
+  "reperes",
+  "habitants-sans-parc-a-300-m",
+  "limites-communales",
+  "espaces-verts-publics-d-au-moins-0-5-ha",
+  "zone-a-moins-de-300-m-a-vol-d-oiseau",
+  "part-des-rues-a-plus-de-300-m-a-pied-d-u",
+  "niveau-de-vie-et-acces-aux-parcs",
+  "part-du-carreau-a-plus-de-300-m-d-un-par"
+ ],
+ "tools": {
+  "fullscreen": true,
+  "geolocate": true,
+  "search": false,
+  "scale": true,
+  "home": true,
+  "geocoder": "ban",
+  "hover": false,
+  "compass": false,
+  "cooperative": false,
+  "measure": true,
+  "table": true,
+  "share": true,
+  "png": true,
+  "print": false,
+  "coords": false,
+  "bookmarks": false,
+  "minimap": false,
+  "globe": false,
+  "advanced": true,
+  "advancedFolded": true
+ },
+ "bookmarks": [],
+ "advanced": {
+  "css": ".pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10)){display:grid;grid-template-columns:78px repeat(3,64px);row-gap:3px;column-gap:3px;align-items:center}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>h3{grid-column:1/-1}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne{position:relative;margin:0;padding:0;display:block;min-height:26px}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:not(:nth-of-type(10))>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:not(:nth-of-type(10))>:first-child{display:block;width:64px!important;height:26px!important;max-width:none;margin:0;border-radius:0}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(3n+1):not(:nth-of-type(10)){grid-column:2}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(-n+3){margin-top:20px}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(1)::before{content:'modeste';position:absolute;top:-19px;left:0;width:64px;text-align:center;font-size:12px;color:var(--muted)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(2)::before{content:'moyen';position:absolute;top:-19px;left:0;width:64px;text-align:center;font-size:12px;color:var(--muted)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(3)::before{content:'aisé';position:absolute;top:-19px;left:0;width:64px;text-align:center;font-size:12px;color:var(--muted)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(1)::after{content:'bon accès';position:absolute;left:-81px;top:5px;width:76px;text-align:right;font-size:12px;color:var(--muted)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(4)::after{content:'partiel';position:absolute;left:-81px;top:5px;width:76px;text-align:right;font-size:12px;color:var(--muted)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(7)::after{content:'sans accès';position:absolute;left:-81px;top:5px;width:76px;text-align:right;font-size:12px;color:var(--muted)}.pm-leg-bloc:has(> .pm-leg-ligne:nth-of-type(10))>.pm-leg-ligne:nth-of-type(10){grid-column:1/-1;display:flex;gap:10px;margin-top:6px}",
+  "html": ""
+ }
+}
