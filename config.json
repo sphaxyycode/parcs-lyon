@@ -1,5 +1,5 @@
 {
- "generator": "PubMap 0.6.0",
+ "generator": "PubMap 0.6.4",
  "projectUrl": "https://github.com/sphaxyycode/pubmap",
  "lang": "fr",
  "meta": {
@@ -43,7 +43,8 @@
   "width": 400,
   "mobile": "tiroir",
   "folders": true,
-  "toggles": "separe"
+  "toggles": "separe",
+  "stacked": "auto"
  },
  "fonts": {
   "fontTitle": {
@@ -562,16 +563,16 @@
     "title": "nom",
     "fields": [
      {
-      "name": "ind_sum",
-      "label": "Habitants"
-     },
-     {
       "name": "pop_sans_sum",
       "label": "Sans parc à 300 m"
      },
      {
       "name": "pct_sans",
       "label": "Part (%)"
+     },
+     {
+      "name": "ind_sum",
+      "label": "Habitants"
      }
     ]
    },
@@ -1074,16 +1075,16 @@
     "title": "commune",
     "fields": [
      {
+      "name": "pct_pied",
+      "label": "Rues à plus de 300 m à pied (%)"
+     },
+     {
       "name": "ind",
       "label": "Habitants du carreau"
      },
      {
       "name": "pop_pied",
       "label": "Sans parc à 300 m à pied"
-     },
-     {
-      "name": "pct_pied",
-      "label": "Rues à plus de 300 m à pied (%)"
      },
      {
       "name": "pct_sans",
@@ -1105,7 +1106,7 @@
    "download": false,
    "id": "niveau-de-vie-et-acces-aux-parcs",
    "name": "Niveau de vie et accès aux parcs",
-   "file": "data/niveau-de-vie-et-acces-aux-parcs.geojson",
+   "file": "data/part-des-rues-a-plus-de-300-m-a-pied-d-u.geojson",
    "kind": "polygon",
    "parts": [
     {
@@ -1452,7 +1453,7 @@
    "download": false,
    "id": "part-du-carreau-a-plus-de-300-m-d-un-par",
    "name": "Part du carreau à plus de 300 m d'un parc",
-   "file": "data/part-du-carreau-a-plus-de-300-m-d-un-par.geojson",
+   "file": "data/part-des-rues-a-plus-de-300-m-a-pied-d-u.geojson",
    "kind": "polygon",
    "parts": [
     {
@@ -1768,16 +1769,16 @@
     "title": "commune",
     "fields": [
      {
+      "name": "pct_sans",
+      "label": "Surface à plus de 300 m (%)"
+     },
+     {
       "name": "ind",
       "label": "Habitants du carreau"
      },
      {
       "name": "pop_sans",
       "label": "Sans parc à 300 m"
-     },
-     {
-      "name": "pct_sans",
-      "label": "Surface à plus de 300 m (%)"
      },
      {
       "name": "estime",
@@ -1803,6 +1804,7 @@
   "niveau-de-vie-et-acces-aux-parcs",
   "part-du-carreau-a-plus-de-300-m-d-un-par"
  ],
+ "single": [],
  "tools": {
   "fullscreen": true,
   "geolocate": true,
